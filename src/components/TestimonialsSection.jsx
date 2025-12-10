@@ -3,18 +3,18 @@ import { Star } from "lucide-react";
 export default function TestimonialsSection() {
   const testimonials = [
     {
-      name: "Alexander Chen",
-      location: "Singapore",
+      name: "Adil Ansari",
+      location: "Mumbai, India",
       text: "The execution speed and reliability are unmatched. My orders fill instantly, and withdrawals arrive the same day. TNS has become essential to my trading routine.",
     },
     {
-      name: "Sofia Martinez",
-      location: "Madrid, Spain",
+      name: "Rajesh Kumar",
+      location: "Delhi, India",
       text: "I've been trading for 7 years across multiple brokers. TNS offers the cleanest platform, most accurate data, and best customer support I've ever experienced.",
     },
     {
-      name: "Michael Okafor",
-      location: "Lagos, Nigeria",
+      name: "Sharayu Bhise",
+      location: "Pune, India",
       text: "As a full-time trader, consistency matters most. TNS delivers 99.9% uptime, transparent spreads, and real 24/7 support — not just a chat bot.",
     },
   ];
