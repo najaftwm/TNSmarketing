@@ -2,8 +2,6 @@ import React, { useState } from "react";
 import axios from "axios";
 import { toast } from "react-toastify";
 import { motion } from "framer-motion"; // eslint-disable-line
-import assets from "../assets/assets";
-import { X } from "lucide-react";
  
 const LoginPage = () => {
   const [formData, setFormData] = useState({

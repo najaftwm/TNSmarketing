@@ -47,20 +47,31 @@ export default function AboutSection() {
             <div className="w-full max-w-lg lg:max-w-xl">
               <div className="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-8 md:p-10 shadow-2xl">
                 {/* Dashboard Header */}
-                <div className="h-4 bg-gray-700 rounded-full w-48 mb-10" />
+               
 
                 {/* Chart placeholders */}
                 <div className="space-y-6">
-                  <div className="h-12 bg-gradient-to-r from-teal-600/20 to-cyan-600/20 rounded-xl" />
-                  <div className="h-12 bg-gradient-to-r from-blue-600/20 to-indigo-600/20 rounded-xl" />
-                  <div className="h-64 bg-gray-800/50 rounded-2xl border border-white/10" />
+                  
+                  <div className="mb-10 flex items-center gap-4">
+                    <img
+                      src="/navweb.png"   // change to your actual image name from public folder
+                      alt="header logo"
+                      className="h-10 w-auto object-contain"
+                    />
+
+                    <div className="h-4 bg-gray-700 rounded-full w-48" />
+                  </div>
+                  <div className="h-64 bg-gray-800/50 rounded-2xl border border-white/10 flex items-center justify-center overflow-hidden">
+                    <img
+                      src="/appss.png"   // your image inside public folder
+                      alt="dashboard demo"
+                      className="w-full h-full object-contain"
+                    />
+                  </div>
                 </div>
 
                 {/* Bottom stats */}
-                <div className="grid grid-cols-2 gap-6 mt-8">
-                  <div className="h-32 bg-gradient-to-br from-teal-600/20 to-teal-700/10 rounded-xl border border-teal-500/20" />
-                  <div className="h-32 bg-gradient-to-br from-blue-600/20 to-purple-600/10 rounded-xl border border-blue-500/20" />
-                </div>
+
               </div>
             </div>
           </div>
